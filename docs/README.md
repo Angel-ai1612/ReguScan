@@ -31,7 +31,7 @@ ReguScan is an open-source EU AI Act compliance scanner that crawls websites, de
 ```bash
 # 1. Clone the repository
 git clone https://github.com/Angel-ai1612/ReguScan.git
-cd reguscan
+cd ReguScan
 
 # 2. Configure environment variables
 cp backend/.env.example backend/.env
